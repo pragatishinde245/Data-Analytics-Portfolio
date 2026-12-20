@@ -25,3 +25,17 @@ To start my career as a Data Analyst and continuously improve my technical and a
 Connect With Me
 - GitHub: https://github.com/pragatishinde245
 
+
+Dashboard Screenshots
+
+1. Executive Overview Dashboard
+[Executive Dashboard](Executive-Dashboard.png.png)
+
+2. Sales Analysis
+[Sales Analysis](Sales%20Analysis.png.png)
+
+3. Placement Analytics
+[Placement Analytics](Placement%20Analytics.png)
+
+4. Financial Analytics
+[Financial Analytics](Financial%20Analytics.png)
